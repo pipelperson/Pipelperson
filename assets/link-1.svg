@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="62" viewBox="0 0 204 62" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .btn { animation: btnIn 11s ease-in-out infinite; }
+    @keyframes btnIn {
+      0%, 62% { opacity: 1; }
+      69%, 75% { opacity: 0; }
+      85%, 100% { opacity: 1; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="203" height="61" rx="10" fill="#0F0A0D" stroke="#281922" />
+  <g class="btn" style="animation-delay:0.10s">
+    <rect x="12" y="15" width="32" height="32" rx="8" fill="#171014" stroke="#291B23" />
+    <g transform="translate(28, 31)"><circle cx="0" cy="0" r="8" stroke="#FF72A0" stroke-width="1.6" fill="none" /><ellipse cx="0" cy="0" rx="3.8" ry="8" stroke="#FF72A0" stroke-width="1.4" fill="none" /><line x1="-8" y1="0" x2="8" y2="0" stroke="#FF72A0" stroke-width="1.4" /></g>
+    <text x="52" y="28" class="mono" font-size="12" font-weight="700" fill="#F8F2F5">Portfolio</text>
+    <text x="52" y="44" class="mono" font-size="8.4" fill="#7D6773">kaylas-portfolio.vercel.app</text>
+  </g>
+</svg>

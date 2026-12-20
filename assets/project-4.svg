@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="122" viewBox="0 0 414 122" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .card {
+      animation: cardIn 11s ease-in-out infinite;
+    }
+    @keyframes cardIn {
+      0%, 62% { opacity: 1; }
+      69%, 75% { opacity: 0; }
+      85%, 100% { opacity: 1; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="413" height="121" rx="12" fill="#0F0A0D" stroke="#281922" />
+  <g class="card" style="animation-delay:0.63s">
+    <rect x="20" y="20" width="8" height="8" rx="2" fill="#E14B7B" />
+    <text x="36" y="29" class="mono" font-size="14" font-weight="700" fill="#F8F2F5">Kant.in</text>
+    <rect x="344" y="20" width="8" height="8" rx="2" fill="#611735" /><rect x="356" y="20" width="8" height="8" rx="2" fill="#A6285A" /><rect x="368" y="20" width="8" height="8" rx="2" fill="#E14B7B" /><rect x="380" y="20" width="8" height="8" rx="2" fill="#FF7EAA" />
+    <text x="20" y="57" class="mono" font-size="11.5" fill="#B29EA8">Campus food ordering &amp; canteen management across</text>
+    <text x="20" y="75" class="mono" font-size="11.5" fill="#B29EA8">web and mobile</text>
+    <rect x="20" y="90" width="192.8" height="20" rx="5" fill="#171014" stroke="#291B23" />
+    <text x="30" y="103.5" class="mono" font-size="10.5" fill="#FF72A0">Laravel · Android · Java</text>
+    <text x="394" y="103.5" text-anchor="end" class="mono" font-size="10.5" fill="#7D6773">repo ↗</text>
+  </g>
+</svg>

@@ -1,0 +1,101 @@
+{
+  "username": "pipelperson",
+  "displayName": "KAYLA",
+  "tagline": "Software engineering student building clean web apps & interfaces",
+  "location": "Bogor, Indonesia",
+  "portfolioUrl": "https://kaylas-portfolio.vercel.app",
+  "linkedinUrl": "https://linkedin.com/in/kayla-fadh-suroso",
+  "email": "kaylafadhs09@gmail.com",
+  "accent": {
+    "name": "berry-rose",
+    "dark": ["#1C1116", "#611735", "#A6285A", "#E14B7B", "#FF7EAA"],
+    "light": ["#EFE6E9", "#F5B8CC", "#E14B7B", "#9E2A55", "#5E1835"]
+  },
+  "about": [
+    {
+      "hash": "a9c4e12",
+      "ref": "HEAD -> main",
+      "message": "shipping bilingual macOS-style portfolio in React & TypeScript",
+      "when": "now"
+    },
+    {
+      "hash": "7f3b810",
+      "message": "built FaciCheck facial screening web app with React & FastAPI",
+      "when": "Dec 2026"
+    },
+    {
+      "hash": "5d2a904",
+      "message": "shipped PuskesMap WebGIS for 25 Bogor health centers & 49 QA tests",
+      "when": "Nov 2026"
+    },
+    {
+      "hash": "3b8e41c",
+      "message": "launched Tanken e-commerce storefront with Laravel, MySQL & Railway",
+      "when": "Jun 2026"
+    },
+    {
+      "hash": "2e1c709",
+      "message": "built Kant.in campus food ordering across Laravel web & Android",
+      "when": "Jun 2026"
+    },
+    {
+      "hash": "1a0f502",
+      "message": "init: software engineering student at IPB University, Bogor",
+      "when": "Aug 2024"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "js", "color": "#F7DF1E" },
+    { "name": "TypeScript", "icon": "ts", "color": "#3178C6" },
+    { "name": "React", "icon": "react", "color": "#61DAFB" },
+    { "name": "Laravel", "icon": "laravel", "color": "#FF2D20" },
+    { "name": "PHP", "icon": "php", "color": "#777BB4" },
+    { "name": "Tailwind", "icon": "tailwind", "color": "#38BDF8" },
+    { "name": "HTML5", "icon": "html", "color": "#E34F26" },
+    { "name": "CSS3", "icon": "css", "color": "#1572B6" },
+    { "name": "MySQL", "icon": "mysql", "color": "#4479A1" },
+    { "name": "PostgreSQL", "icon": "postgres", "color": "#336791" },
+    { "name": "Python", "icon": "python", "color": "#3776AB" },
+    { "name": "Java", "icon": "java", "color": "#F89820" },
+    { "name": "Git", "icon": "git", "color": "#F05033" },
+    { "name": "Figma", "icon": "figma", "color": "#F24E1E" },
+    { "name": "Selenium", "icon": "selenium", "color": "#43B02A" },
+    { "name": "Vitest", "icon": "vitest", "color": "#6E9F18" }
+  ],
+  "projects": [
+    {
+      "name": "FaciCheck",
+      "stack": "React · TypeScript · FastAPI",
+      "description": "Guided facial screening web app with 12 live camera quality checks",
+      "url": "https://github.com/pipelperson/facicheck",
+      "badge": "LIVE"
+    },
+    {
+      "name": "Tanken",
+      "stack": "Laravel · MySQL · Tailwind",
+      "description": "E-commerce storefront with 8 core modules & size-based stock control",
+      "url": "https://github.com/Arettaaa/TANKEN-APP",
+      "badge": "LIVE"
+    },
+    {
+      "name": "PuskesMap",
+      "stack": "Laravel · Leaflet · PostGIS",
+      "description": "WebGIS decision support for 25 Bogor public health centers",
+      "url": "https://github.com/azrilzulfan/PuskesMap",
+      "badge": "LIVE"
+    },
+    {
+      "name": "Kant.in",
+      "stack": "Laravel · Android · Java",
+      "description": "Campus food ordering & canteen management across web and mobile",
+      "url": "https://github.com/Arettaaa/Kant.in",
+      "badge": "TEAM"
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "handle": "kaylas-portfolio.vercel.app", "url": "https://kaylas-portfolio.vercel.app", "icon": "globe" },
+    { "label": "GitHub", "handle": "@pipelperson", "url": "https://github.com/pipelperson", "icon": "github" },
+    { "label": "LinkedIn", "handle": "kayla-fadh-suroso", "url": "https://linkedin.com/in/kayla-fadh-suroso", "icon": "linkedin" },
+    { "label": "Email", "handle": "kaylafadhs09@gmail.com", "url": "mailto:kaylafadhs09@gmail.com", "icon": "mail" }
+  ]
+}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="282" viewBox="0 0 840 282" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .branch {
+      stroke-dasharray: 160;
+      stroke-dashoffset: 0;
+      animation: drawLine 11s ease-in-out infinite;
+    }
+    @keyframes drawLine {
+      0%, 58% { stroke-dashoffset: 0; }
+      66%, 72% { stroke-dashoffset: 160; }
+      86%, 100% { stroke-dashoffset: 0; }
+    }
+    .row {
+      animation: fadeRow 11s ease-in-out infinite;
+    }
+    @keyframes fadeRow {
+      0%, 58% { opacity: 1; }
+      66%, 72% { opacity: 0; }
+      84%, 100% { opacity: 1; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="281" rx="12" fill="#0F0A0D" stroke="#281922" />
+  <rect x="24" y="22" width="9" height="9" rx="2" fill="#E14B7B" />
+  <text x="41" y="31" class="mono" font-size="13" font-weight="700" fill="#F8F2F5">about</text>
+  <text x="95" y="31" class="mono" font-size="12" fill="#7D6773">git log --graph --oneline</text>
+  <line x1="33" y1="72" x2="33" y2="232" stroke="#E14B7B" stroke-width="2" class="branch" />
+  
+    <g class="row" style="animation-delay:0.25s">
+      <rect x="28" y="67" width="10" height="10" rx="2.5" fill="#0F0A0D" stroke="#E14B7B" stroke-width="2" />
+      <text x="52" y="76" class="mono" font-size="12.5">
+        <tspan fill="#7D6773">a9c4e12</tspan><tspan fill="#FF72A0" font-weight="700"> (HEAD -&gt; main)</tspan><tspan fill="#F8F2F5">  shipping bilingual macOS-style portfolio in React &amp; TypeScript</tspan>
+      </text>
+      <text x="814" y="76" text-anchor="end" class="mono" font-size="11.5" fill="#7D6773">now</text>
+    </g>
+    <g class="row" style="animation-delay:0.47s">
+      <rect x="28" y="99" width="10" height="10" rx="2.5" fill="#E14B7B" stroke="#E14B7B" stroke-width="2" />
+      <text x="52" y="108" class="mono" font-size="12.5">
+        <tspan fill="#7D6773">7f3b810</tspan><tspan fill="#F8F2F5">  built FaciCheck facial screening web app with React &amp; FastAPI</tspan>
+      </text>
+      <text x="814" y="108" text-anchor="end" class="mono" font-size="11.5" fill="#7D6773">Dec 2026</text>
+    </g>
+    <g class="row" style="animation-delay:0.69s">
+      <rect x="28" y="131" width="10" height="10" rx="2.5" fill="#E14B7B" stroke="#E14B7B" stroke-width="2" />
+      <text x="52" y="140" class="mono" font-size="12.5">
+        <tspan fill="#7D6773">5d2a904</tspan><tspan fill="#F8F2F5">  shipped PuskesMap WebGIS for 25 Bogor health centers &amp; 49 QA tests</tspan>
+      </text>
+      <text x="814" y="140" text-anchor="end" class="mono" font-size="11.5" fill="#7D6773">Nov 2026</text>
+    </g>
+    <g class="row" style="animation-delay:0.91s">
+      <rect x="28" y="163" width="10" height="10" rx="2.5" fill="#E14B7B" stroke="#E14B7B" stroke-width="2" />
+      <text x="52" y="172" class="mono" font-size="12.5">
+        <tspan fill="#7D6773">3b8e41c</tspan><tspan fill="#F8F2F5">  launched Tanken e-commerce storefront with Laravel, MySQL &amp; Railway</tspan>
+      </text>
+      <text x="814" y="172" text-anchor="end" class="mono" font-size="11.5" fill="#7D6773">Jun 2026</text>
+    </g>
+    <g class="row" style="animation-delay:1.13s">
+      <rect x="28" y="195" width="10" height="10" rx="2.5" fill="#E14B7B" stroke="#E14B7B" stroke-width="2" />
+      <text x="52" y="204" class="mono" font-size="12.5">
+        <tspan fill="#7D6773">2e1c709</tspan><tspan fill="#F8F2F5">  built Kant.in campus food ordering across Laravel web &amp; Android</tspan>
+      </text>
+      <text x="814" y="204" text-anchor="end" class="mono" font-size="11.5" fill="#7D6773">Jun 2026</text>
+    </g>
+    <g class="row" style="animation-delay:1.35s">
+      <rect x="28" y="227" width="10" height="10" rx="2.5" fill="#E14B7B" stroke="#E14B7B" stroke-width="2" />
+      <text x="52" y="236" class="mono" font-size="12.5">
+        <tspan fill="#7D6773">1a0f502</tspan><tspan fill="#F8F2F5">  init: software engineering student at IPB University, Bogor</tspan>
+      </text>
+      <text x="814" y="236" text-anchor="end" class="mono" font-size="11.5" fill="#7D6773">Aug 2024</text>
+    </g>
+</svg>

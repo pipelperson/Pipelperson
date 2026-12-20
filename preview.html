@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kayla GitHub Profile Preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      padding: 28px 16px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .wrap {
+      width: 840px;
+      max-width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    img { width: 100%; display: block; height: auto; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <img src="./assets/header.svg" alt="Header" />
+    <img src="./assets/about.svg" alt="About" />
+    <img src="./assets/stack.svg" alt="Stack" />
+    <img src="./assets/stats.svg" alt="Stats" />
+    <img src="./assets/languages.svg" alt="Languages" />
+    <img src="./assets/streak.svg" alt="Streak" />
+    <img src="./assets/projects-header.svg" alt="Projects" />
+    <div class="grid-2">
+      <img src="./assets/project-1.svg" alt="FaciCheck" />
+      <img src="./assets/project-2.svg" alt="Tanken" />
+      <img src="./assets/project-3.svg" alt="PuskesMap" />
+      <img src="./assets/project-4.svg" alt="Kant.in" />
+    </div>
+    <div class="grid-4">
+      <img src="./assets/link-1.svg" alt="Portfolio" />
+      <img src="./assets/link-2.svg" alt="GitHub" />
+      <img src="./assets/link-3.svg" alt="LinkedIn" />
+      <img src="./assets/link-4.svg" alt="Email" />
+    </div>
+    <img src="./assets/footer.svg" alt="Footer" />
+  </div>
+</body>
+</html>
